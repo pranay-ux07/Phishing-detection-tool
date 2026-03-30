@@ -1,0 +1,4 @@
+https://google.com
+http://secure-login-bank.xyz
+http://192.168.1.1/login
+https://verify-account-update.com
